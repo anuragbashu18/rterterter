@@ -1,0 +1,35 @@
+# Learning reports and private notes
+report_implementation/
+bug_report/
+
+# Agent prompt and internal planning
+agent_prompt.md
+AGENT_PROMPT.md
+planning.md
+setup_demo.txt
+
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+!.env.example
+
+# Build outputs
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
